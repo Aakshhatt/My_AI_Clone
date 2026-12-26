@@ -1,3 +1,5 @@
+# Live link:-
+(On first time, please wait for a minute for first reply and then the speed gets back to normal) : https://my-ai-clone-x8gg.onrender.com/
 # My_AI_Clone
 A personal AI clone that answers questions by text or voice in my own cloned voice. Built with Python, FastAPI, Groq and Fish Audio.
 # Akshat's AI Clone
