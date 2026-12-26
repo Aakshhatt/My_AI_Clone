@@ -20,6 +20,8 @@ Python, FastAPI, Groq (language model and speech-to-text), Fish Audio (voice)
 <img width="1418" height="666" alt="demo" src="https://github.com/user-attachments/assets/8e10f2fa-6b9e-4fd9-af17-4666ffe6405d" />
 <img width="597" height="858" alt="demo1" src="https://github.com/user-attachments/assets/c6ad652f-d1fe-4c5d-975e-3d0e3bdccee8" />
 
+## WE HAVE USED HEYGEN SOFTWARE TO CREATE A DIGITAL CLONE INTRODUCTION.
+
 
 
 ## Note
