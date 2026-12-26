@@ -16,5 +16,11 @@ A web app that answers questions about me, as an AI version of me.
 ## Built with
 Python, FastAPI, Groq (language model and speech-to-text), Fish Audio (voice)
 
+## Screenshots :-
+<img width="1418" height="666" alt="demo" src="https://github.com/user-attachments/assets/8e10f2fa-6b9e-4fd9-af17-4666ffe6405d" />
+<img width="597" height="858" alt="demo1" src="https://github.com/user-attachments/assets/c6ad652f-d1fe-4c5d-975e-3d0e3bdccee8" />
+
+
+
 ## Note
 This is an AI, not the real Akshat, and it can make mistakes.
